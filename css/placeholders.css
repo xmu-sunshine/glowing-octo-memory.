@@ -1,0 +1,31 @@
+/* 占位图片样式 */
+.gallery-item img[src*="images/photo"] {
+    width: 100%;
+    height: auto;
+    display: block;
+    min-height: 200px;
+    background: linear-gradient(45deg, #2c3e50 25%, transparent 25%, transparent 75%, #2c3e50 75%),
+                linear-gradient(45deg, #2c3e50 25%, transparent 25%, transparent 75%, #2c3e50 75%);
+    background-size: 60px 60px;
+    background-position: 0 0, 30px 30px;
+}
+
+/* 不同类型的占位图片 */
+.photo1 { background: linear-gradient(135deg, #1a2a6c, #b21f1f, #1a2a6c); }
+.photo2 { background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b); }
+.photo3 { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+.photo4 { background: linear-gradient(135deg, #8e2de2, #4a00e0); }
+.photo5 { background: linear-gradient(135deg, #009fff, #ec2f4b); }
+.photo6 { background: linear-gradient(135deg, #4b6cb7, #182848); }
+.photo7 { background: linear-gradient(135deg, #141e30, #243b55); }
+.photo8 { background: linear-gradient(135deg, #614385, #516395); }
+
+/* 为每个画廊项目设置特定背景 */
+.gallery-item:nth-child(1) img { background: linear-gradient(135deg, #1a2a6c, #b21f1f, #1a2a6c); }
+.gallery-item:nth-child(2) img { background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b); }
+.gallery-item:nth-child(3) img { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+.gallery-item:nth-child(4) img { background: linear-gradient(135deg, #8e2de2, #4a00e0); }
+.gallery-item:nth-child(5) img { background: linear-gradient(135deg, #009fff, #ec2f4b); }
+.gallery-item:nth-child(6) img { background: linear-gradient(135deg, #4b6cb7, #182848); }
+.gallery-item:nth-child(7) img { background: linear-gradient(135deg, #141e30, #243b55); }
+.gallery-item:nth-child(8) img { background: linear-gradient(135deg, #614385, #516395); }
